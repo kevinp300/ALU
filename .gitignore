@@ -1,0 +1,18 @@
+# Ignore ModelSim/Questa compilation libraries
+work/
+sim/work/
+transcript
+*.wlf
+*.mpf
+*.mti
+*.log
+
+# Ignore waveform data
+waves/
+
+# Ignore VS Code settings
+.vscode/
+
+# Ignore OS junk
+.DS_Store
+Thumbs.db
